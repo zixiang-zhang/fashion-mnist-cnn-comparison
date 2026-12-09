@@ -1,0 +1,31 @@
+=== MLP (augmented=False) ===
+  epoch 1/8 train_loss=0.3978 train_acc=0.8542 val_loss=0.4352 val_acc=0.8474
+  epoch 2/8 train_loss=0.3118 train_acc=0.8845 val_loss=0.3684 val_acc=0.8664
+  epoch 3/8 train_loss=0.3087 train_acc=0.8852 val_loss=0.3645 val_acc=0.8648
+  epoch 4/8 train_loss=0.2591 train_acc=0.9006 val_loss=0.3268 val_acc=0.8796
+  epoch 5/8 train_loss=0.2385 train_acc=0.9106 val_loss=0.3231 val_acc=0.8852
+  epoch 6/8 train_loss=0.2531 train_acc=0.9061 val_loss=0.3403 val_acc=0.8754
+  epoch 7/8 train_loss=0.2263 train_acc=0.9134 val_loss=0.3092 val_acc=0.8860
+  epoch 8/8 train_loss=0.2056 train_acc=0.9184 val_loss=0.3260 val_acc=0.8842
+MLP: test_acc=0.8850 macroF1=0.8849 time=210.2s
+=== SimpleCNN (augmented=False) ===
+  epoch 1/8 train_loss=0.3143 train_acc=0.8870 val_loss=0.3393 val_acc=0.8760
+  epoch 2/8 train_loss=0.2572 train_acc=0.9064 val_loss=0.2937 val_acc=0.8922
+  epoch 3/8 train_loss=0.2079 train_acc=0.9216 val_loss=0.2509 val_acc=0.9106
+  epoch 4/8 train_loss=0.1796 train_acc=0.9336 val_loss=0.2402 val_acc=0.9090
+  epoch 5/8 train_loss=0.1963 train_acc=0.9250 val_loss=0.2565 val_acc=0.9044
+  epoch 6/8 train_loss=0.1450 train_acc=0.9461 val_loss=0.2372 val_acc=0.9156
+  epoch 7/8 train_loss=0.1219 train_acc=0.9567 val_loss=0.2283 val_acc=0.9154
+  epoch 8/8 train_loss=0.1199 train_acc=0.9620 val_loss=0.2320 val_acc=0.9136
+SimpleCNN: test_acc=0.9150 macroF1=0.9144 time=783.1s
+=== ImprovedCNN (augmented=True) ===
+  epoch 1/8 train_loss=0.6715 train_acc=0.7486 val_loss=0.5961 val_acc=0.7734
+  epoch 2/8 train_loss=0.5310 train_acc=0.7911 val_loss=0.4908 val_acc=0.8098
+  epoch 3/8 train_loss=0.5250 train_acc=0.7900 val_loss=0.4985 val_acc=0.8088
+  epoch 4/8 train_loss=0.4693 train_acc=0.8194 val_loss=0.4336 val_acc=0.8366
+  epoch 5/8 train_loss=0.4401 train_acc=0.8327 val_loss=0.3873 val_acc=0.8574
+  epoch 6/8 train_loss=0.4422 train_acc=0.8341 val_loss=0.3821 val_acc=0.8596
+  epoch 7/8 train_loss=0.4246 train_acc=0.8377 val_loss=0.3754 val_acc=0.8606
+  epoch 8/8 train_loss=0.4033 train_acc=0.8494 val_loss=0.3596 val_acc=0.8720
+ImprovedCNN: test_acc=0.8698 macroF1=0.8655 time=1164.2s
+Done. Results saved to results/results.json

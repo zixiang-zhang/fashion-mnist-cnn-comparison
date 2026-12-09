@@ -1,0 +1,7 @@
+matplotlib
+scikit-learn
+pandas
+seaborn
+numpy
+# torch / torchvision (CPU) 请单独安装:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
